@@ -2,7 +2,7 @@
 
   <!-- Typing SVG Header -->
   <a href="https://github.com/paulodaniell">
-    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=3500&pause=1200&color=2F81F7&center=true&vCenter=true&width=750&lines=PAULO+DANIEL;DESENVOLVIMENTO+FULL+STACK;NODE.JS+%E2%80%A2+TYPESCRIPT+%E2%80%A2+REACT;APIS+REST+%E2%80%A2+AUTENTICA%C3%87%C3%83O+%E2%80%A2+BANCO+DE+DADOS;RESIDENTE+TECNOL%C3%93GICO+NO+PORTO+DIGITAL" alt="Paulo Daniel" />
+    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=3500&pause=1200&color=2F81F7&center=true&vCenter=true&width=750&lines=PAULO+DANIEL;DESENVOLVIMENTO+FULL+STACK;NODE.JS+%E2%80%A2+TYPESCRIPT+%E2%80%A2+REACT;APIS+REST+%E2%80%A2+AUTENTICA%C3%87%C3%83O+%E2%80%A2+BANCO+DE+DADOS" alt="Paulo Daniel" />
   </a>
 
   <h3>Desenvolvedor Full Stack</h3>
